@@ -1,0 +1,288 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-image: url("background.jpg");
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  background-color: rgb(245, 177, 138);
+  color: white;
+  padding: 0;
+  overflow-x: hidden;
+  padding-bottom: 60px;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+header {
+  background-color: rgb(253, 239, 221);
+  display: flex;
+  align-items: center;
+  height: 70px;
+  padding: 0 20px;
+  justify-content: space-between;
+  width: 100%;
+  z-index: 10;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(5px);
+  padding: 15px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+.nav-links {
+  display: flex;
+  justify-content: right;
+  gap: 30px;
+  padding-right: 26px;
+}
+
+nav a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+  padding: 8px 18px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
+
+nav a:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: white;
+  transform: scale(1.05);
+}
+
+.home-section {
+  background-image: url("gambar.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+  padding: 100px 20px 80px;
+}
+
+.home-section h1 {
+  font-size: 50px;
+  margin: 0;
+  padding: 10px;
+}
+
+.home-section p {
+  font-size: 28px;
+  padding: 10px;
+}
+
+.informasi {
+  color: white;
+  padding-top: 30px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.card {
+  width: 200px;
+  margin: 10px;
+  height: 440px;
+  box-shadow: 0 0 2px;
+  padding: 10px;
+  text-align: center;
+  background-color: rgb(148, 101, 40);
+  margin-top: 80px;
+  transition: 0.3s ease;
+}
+
+.card img {
+  width: 90%;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.impactt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.impact {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.nama {
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: larger;
+}
+
+.deskripsi {
+  color: white;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+}
+
+.logo img {
+  max-height: 60px;
+  margin: 0;
+  padding: 2px 2px;
+}
+
+.footer {
+  background-color: #f5e8d3;
+  padding: 10px 0;
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  color: #000;
+  font-weight: bold;
+}
+
+.footer .icons a {
+  color: #000;
+  margin: 0 15px;
+  font-size: 24px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer .icons a:hover {
+  transform: scale(1.2);
+  color: #ffa86e;
+}
+
+.process-section {
+  text-align: center;
+  padding: 60px 20px 100px;
+  text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+}
+
+.process-image {
+  width: 60%;
+  max-width: 800px;
+  height: auto;
+  display: block;
+  margin: 0 auto 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+.process-section h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.process-list {
+  list-style-type: disc;
+  text-align: left;
+  display: inline-block;
+  max-width: 800px;
+  font-size: 22px;
+  line-height: 1.7;
+  padding-left: 20px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+}
+.info-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 40px 20px;
+}
+
+.info-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  max-width: 800px;
+  padding: 30px 40px;
+  color: white;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 30px rgba(255, 255, 255, 0.3);
+}
+
+.info-card h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+}
+
+.info-card p {
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+.solusi {
+  text-align: center;
+  color: white;
+  padding: 50px 20px;
+}
+
+.solusi-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap; /* agar tetap rapi di layar kecil */
+  margin-top: 30px;
+}
+
+.solusi-card {
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  width: 300px;
+  padding: 25px;
+  text-align: left;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.solusi-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.solusi-card h3 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+.solusi-card ul {
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.solusi-card li {
+  color: #f1f1f1;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
